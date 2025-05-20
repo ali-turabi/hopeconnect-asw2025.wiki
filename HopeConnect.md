@@ -1,4 +1,4 @@
-### ### Welcome to the HopeConnect wiki!
+### Welcome to the HopeConnect wiki!
 
 ## Introduction:
 HopeConnect is a backend API platform built to support orphaned children in Gaza after the war by streamlining donations, sponsorships, and support services. The project emphasizes transparency, efficiency, and security, providing a bridge between donors, sponsors, volunteers, and orphanages.
