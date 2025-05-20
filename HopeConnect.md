@@ -8,11 +8,12 @@ Developed using Node.js (Express.js) (or your chosen stack), the system follows 
 ## Project Structure
 ![image](https://github.com/user-attachments/assets/c47699b5-367e-4f76-971b-c96316541a6f)
 
-The RentItOut project is organized into a modular file structure to ensure clarity, maintainability, and scalability. Below is an overview of the main directories and files:
+The HopeConnect project is organized into a modular file structure to ensure clarity, maintainability, and scalability. Below is an overview of the main directories and files:
 
 • controllers/: This folder contains all the controllers for handling the application's business logic. Each controller is responsible for a specific set of functionalities, such as managing items, handling deliveries, or processing rentals.
 
-• db_associations/: Defines associations and relationships between different models. This helps in establishing clear connections among various data entities, enhancing the consistency and integrity of data operations. • middleware/: Contains middleware functions used for request validation, authentication, and other preprocessing tasks to ensure data integrity and security throughout the application.
+• config/: Defines associations and relationships between different models. This helps in establishing clear connections among various data entities, enhancing the consistency and integrity of data operations. 
+• middleware/: Contains middleware functions used for request validation, authentication, and other preprocessing tasks to ensure data integrity and security throughout the application.
 
 • models/: Holds the Sequelize models and raw SQL queries that define the application's database schema. This setup combines ORM and raw SQL for optimized data handling, allowing both easy model management and performance-oriented custom queries.
 
