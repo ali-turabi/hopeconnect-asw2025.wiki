@@ -33,3 +33,5 @@ This structure facilitates a clean, organized, and scalable codebase, supporting
 
 
 ## Database Design
+![image](https://github.com/user-attachments/assets/05212ca6-8b8e-45c6-ae43-0598c054166d)
+
